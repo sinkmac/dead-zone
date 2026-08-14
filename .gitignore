@@ -1,0 +1,6 @@
+# Dead Zone — repo ignores
+node_modules/
+build/
+.DS_Store
+*.log
+.env
